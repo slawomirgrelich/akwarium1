@@ -9,8 +9,8 @@
   <!-- Open Graph / podgląd linku na Facebooku i Messengerze -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://slawomirgrelich.github.io/akwarium1/">
-  <meta property="og:title" content="Akwarysta PRO – Polityka Prywatności, EULA i Wsparcie">
-  <meta property="og:description" content="Kompletny dziennik i asystent akwarystyczny z AI dla iOS i Android. Dokumentacja prawna, usuwanie konta i wsparcie techniczne.">
+  <meta property="og:title" content="Akwarysta PRO – Dziennik i Asystent Akwarystyczny AI">
+  <meta property="og:description" content="Kompletny dziennik i asystent akwarystyczny z AI dla iOS i Android. Pobierz z Google Play lub App Store.">
   <meta property="og:image" content="https://slawomirgrelich.github.io/akwarium1/logo.png">
   <meta name="twitter:card" content="summary">
   <meta name="theme-color" content="#040b12">
@@ -177,7 +177,67 @@
       font-size: 1.03rem;
       color: var(--text-muted);
       max-width: 580px;
-      margin: 0 auto 26px;
+      margin: 0 auto 22px;
+    }
+
+    /* Przyciski sklepów */
+    .store-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin: 0 auto 28px;
+    }
+
+    .store-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(11, 25, 40, 0.9);
+      border: 1px solid rgba(34, 211, 238, 0.32);
+      border-radius: 14px;
+      padding: 10px 20px;
+      color: #ffffff;
+      text-decoration: none;
+      min-width: 195px;
+      transition: all 0.2s ease;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.32);
+      backdrop-filter: blur(12px);
+    }
+
+    .store-btn:hover {
+      border-color: var(--cyan);
+      background: rgba(14, 34, 54, 0.95);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 26px rgba(6, 182, 212, 0.24);
+    }
+
+    .store-btn svg {
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+      color: var(--cyan);
+    }
+
+    .store-btn-text {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      line-height: 1.15;
+    }
+
+    .store-btn-sub {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .store-btn-main {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #ffffff;
     }
 
     /* Zakładki główne */
@@ -580,6 +640,10 @@
         padding: 10px 10px;
         font-size: 0.84rem;
       }
+      .store-btn {
+        width: 100%;
+        justify-content: center;
+      }
     }
   </style>
 </head>
@@ -599,12 +663,41 @@
     </div>
     <div class="pill">
       <span class="pill-dot"></span>
-      <span class="lang-pl">Dokumentacja prawna i wsparcie • iOS & Android</span>
-      <span class="lang-en">Legal Documentation & Support • iOS & Android</span>
+      <span class="lang-pl">Dokumentacja prawna i wsparcie • iOS &amp; Android</span>
+      <span class="lang-en">Legal Documentation &amp; Support • iOS &amp; Android</span>
     </div>
     <h1>Akwarysta PRO</h1>
     <p class="lang-pl">Polityka Prywatności, Regulamin (EULA) oraz centrum wsparcia dla użytkowników aplikacji.</p>
     <p class="lang-en">Privacy Policy, Terms of Use (EULA), and user support center.</p>
+
+    <!-- Przyciski pobierania Google Play i App Store -->
+    <div class="store-buttons">
+      <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.slawek.grelich.akwarium" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.802 8.99l-2.303 2.303-8.635-8.635z"/>
+        </svg>
+        <div class="store-btn-text">
+          <span class="store-btn-sub">
+            <span class="lang-pl">Pobierz z</span>
+            <span class="lang-en">Get it on</span>
+          </span>
+          <span class="store-btn-main">Google Play</span>
+        </div>
+      </a>
+
+      <a class="store-btn" href="https://apps.apple.com/pl/app/akwarysta-pro/id6853067174" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/>
+        </svg>
+        <div class="store-btn-text">
+          <span class="store-btn-sub">
+            <span class="lang-pl">Pobierz w</span>
+            <span class="lang-en">Download on the</span>
+          </span>
+          <span class="store-btn-main">App Store</span>
+        </div>
+      </a>
+    </div>
 
     <div class="tabs" role="tablist">
       <button class="tab-btn active" data-tab="privacy" onclick="switchTab('privacy')">
@@ -644,8 +737,8 @@
           <span class="lang-en">Last Updated</span>
         </div>
         <div class="meta-value">
-          <span class="lang-pl">29 grudnia 2026 r.</span>
-          <span class="lang-en">December 29, 2026</span>
+          <span class="lang-pl">1 stycznia 2027 r.</span>
+          <span class="lang-en">January 1, 2027</span>
         </div>
       </div>
     </div>
@@ -661,7 +754,7 @@
           </div>
           <h2>
             <span class="lang-pl">1. Polityka prywatności i zakres przetwarzanych danych</span>
-            <span class="lang-en">1. Privacy Policy & Data Collected</span>
+            <span class="lang-en">1. Privacy Policy &amp; Data Collected</span>
           </h2>
         </div>
 
@@ -680,7 +773,7 @@
           <div class="data-tile">
             <div class="data-tile-title">
               <span class="lang-pl">Dane akwarium i AI</span>
-              <span class="lang-en">Aquarium & AI Data</span>
+              <span class="lang-en">Aquarium &amp; AI Data</span>
             </div>
             <p class="lang-pl">Wpisy dziennika, parametry wody, harmonogramy, konfiguracja zbiorników oraz zdjęcia przesyłane dobrowolnie do Skanera AI.</p>
             <p class="lang-en">Logbook entries, water parameters, schedules, tank configurations, and photos voluntarily submitted to the AI Scanner.</p>
@@ -690,8 +783,8 @@
               <span class="lang-pl">Dane techniczne</span>
               <span class="lang-en">Technical Data</span>
             </div>
-            <p class="lang-pl">Podstawowa diagnostyka i anonimowe statystyki działania (Google Firebase Analytics), niezbędne do stabilności i rozwoju aplikacji.</p>
-            <p class="lang-en">Basic diagnostics and product interaction analytics (Google Firebase Analytics) used solely to improve app stability and features.</p>
+            <p class="lang-pl">Anonimowe statystyki działania (Firebase Analytics), raporty awarii (Firebase Crashlytics) oraz identyfikatory urządzeń (FCM) do obsługi powiadomień.</p>
+            <p class="lang-en">Anonymous usage analytics (Firebase Analytics), crash logs (Firebase Crashlytics), and device tokens (FCM) for push notifications.</p>
           </div>
         </div>
 
@@ -808,7 +901,7 @@
           </div>
           <h2>
             <span class="lang-pl">Regulamin korzystania z aplikacji (EULA)</span>
-            <span class="lang-en">Terms of Use & End User License Agreement (EULA)</span>
+            <span class="lang-en">Terms of Use &amp; End User License Agreement (EULA)</span>
           </h2>
         </div>
 
@@ -818,15 +911,15 @@
         <ul class="clean-list">
           <li>
             <span class="lang-pl"><strong>Charakter informacyjny i funkcje AI:</strong> Aplikacja służy jako dziennik akwarystyczny oraz narzędzie pomocnicze. Wyniki Skanera AI, AI Doradcy parametrów oraz kalkulatorów mają charakter wyłącznie orientacyjny i nie zastępują profesjonalnej porady weterynaryjnej ani instrukcji producentów preparatów.</span>
-            <span class="lang-en"><strong>Informational Purpose & AI Features:</strong> The app is an aquarium logbook and hobbyist assistant. AI Scanner results, AI Water Advisor suggestions, and calculators are provided for informational purposes only and do not replace veterinary advice or manufacturer instructions.</span>
+            <span class="lang-en"><strong>Informational Purpose &amp; AI Features:</strong> The app is an aquarium logbook and hobbyist assistant. AI Scanner results, AI Water Advisor suggestions, and calculators are provided for informational purposes only and do not replace veterinary advice or manufacturer instructions.</span>
           </li>
           <li>
             <span class="lang-pl"><strong>Subskrypcje PRO i dostęp Lifetime:</strong> Podstawowe funkcje aplikacji są darmowe. Opcjonalne plany <strong>Akwarysta PRO</strong> (subskrypcja miesięczna, roczna lub jednorazowy zakup Lifetime) są obsługiwane i rozliczane wyłącznie przez <strong>Apple App Store</strong> lub <strong>Google Play</strong>. Subskrypcje odnawiają się automatycznie, chyba że zostaną anulowane w ustawieniach konta sklepu co najmniej 24 godziny przed końcem bieżącego okresu.</span>
-            <span class="lang-en"><strong>PRO Subscriptions & Lifetime Access:</strong> Core features are free. Optional <strong>Akwarysta PRO</strong> plans (monthly, yearly auto-renewing subscriptions, or one-time Lifetime unlock) are billed exclusively through the <strong>Apple App Store</strong> or <strong>Google Play</strong>. Subscriptions renew automatically unless canceled in your store account settings at least 24 hours before the end of the current period.</span>
+            <span class="lang-en"><strong>PRO Subscriptions &amp; Lifetime Access:</strong> Core features are free. Optional <strong>Akwarysta PRO</strong> plans (monthly, yearly auto-renewing subscriptions, or one-time Lifetime unlock) are billed exclusively through the <strong>Apple App Store</strong> or <strong>Google Play</strong>. Subscriptions renew automatically unless canceled in your store account settings at least 24 hours before the end of the current period.</span>
           </li>
           <li>
             <span class="lang-pl"><strong>Treści użytkowników (UGC) i moderacja:</strong> Użytkownicy publikujący zdjęcia lub porady w sekcjach społecznościowych zobowiązują się do przestrzegania kultury i prawa (zakaz spamu, treści obraźliwych lub nielegalnych). Aplikacja zapewnia możliwość <strong>zgłaszania treści</strong> oraz <strong>ukrywania użytkowników</strong>. Administrator zastrzega sobie prawo do usunięcia naruszających regulamin wpisów lub blokady konta.</span>
-            <span class="lang-en"><strong>User-Generated Content (UGC) & Moderation:</strong> Users sharing photos or tips agree not to post spam, offensive, or unlawful content. The app provides in-app tools to <strong>report content</strong> and <strong>hide/block users</strong>. The administrator reserves the right to remove violating content or suspend offending accounts.</span>
+            <span class="lang-en"><strong>User-Generated Content (UGC) &amp; Moderation:</strong> Users sharing photos or tips agree not to post spam, offensive, or unlawful content. The app provides in-app tools to <strong>report content</strong> and <strong>hide/block users</strong>. The administrator reserves the right to remove violating content or suspend offending accounts.</span>
           </li>
           <li>
             <span class="lang-pl"><strong>Linki partnerskie:</strong> Aplikacja może wyświetlać oznaczone linki partnerskie do zewnętrznych sklepów z fizycznymi produktami akwarystycznymi. Zakupy dokonywane są na zasadach danego sklepu.</span>
@@ -853,7 +946,7 @@
           </div>
           <h2>
             <span class="lang-pl">Centrum wsparcia i najczęstsze pytania (FAQ)</span>
-            <span class="lang-en">Support Center & Frequently Asked Questions</span>
+            <span class="lang-en">Support Center &amp; Frequently Asked Questions</span>
           </h2>
         </div>
 
@@ -876,7 +969,7 @@
               <span class="lang-en">How do I cancel a subscription?</span>
             </div>
             <p class="faq-a lang-pl">Subskrypcjami zarządzasz bezpośrednio w ustawieniach swojego sklepu: <strong>Ustawienia iPhone → Apple ID → Subskrypcje</strong> (iOS) lub <strong>Sklep Google Play → Płatności i subskrypcje</strong> (Android).</p>
-            <p class="faq-a lang-en">Subscriptions are managed directly in your store settings: <strong>iPhone Settings → Apple ID → Subscriptions</strong> (iOS) or <strong>Google Play Store → Payments & subscriptions</strong> (Android).</p>
+            <p class="faq-a lang-en">Subscriptions are managed directly in your store settings: <strong>iPhone Settings → Apple ID → Subscriptions</strong> (iOS) or <strong>Google Play Store → Payments &amp; subscriptions</strong> (Android).</p>
           </div>
 
           <div class="faq-item">
@@ -908,8 +1001,8 @@
   </main>
 
   <footer>
-    <span class="lang-pl">© 2026 Akwarysta PRO – Sławomir Grelich. Wszelkie prawa zastrzeżone.</span>
-    <span class="lang-en">© 2026 Akwarysta PRO – Sławomir Grelich. All rights reserved.</span>
+    <span class="lang-pl">&copy; 2027 Akwarysta PRO – Sławomir Grelich. Wszelkie prawa zastrzeżone.</span>
+    <span class="lang-en">&copy; 2027 Akwarysta PRO – Sławomir Grelich. All rights reserved.</span>
   </footer>
 
   <script>
